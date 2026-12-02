@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PublicNavigation } from "./components/public-navigation";
 
-const MARKETPLACE_URL = "https://assetpass-app.vercel.app/marketplace";
+const MARKETPLACE_URL = "https://marketplace.assetpass.nexushubgroup.co.ke";
 
 const lifecycle = [
   ["01", "Register", "Establish a structured asset record and digital identity."],
@@ -69,7 +69,7 @@ export default function Home() {
 
     <section className="release-security"><div className="home-container release-security-grid"><div><small>SECURITY & GOVERNANCE</small><h2>Useful information.<br/>Appropriate access.</h2></div><div><p>AssetPass is designed around controlled access, clear application boundaries and responsible disclosure. A public identifier is not permission to view private records.</p><Link href="/security" className="release-inline-link">Read about security and privacy →</Link></div></div></section>
 
-    <section className="release-final"><div className="home-container"><small>START WITH THE RIGHT EXPERIENCE</small><h2>Bring your assets into clearer view.</h2><p>Explore AssetPass Core, discover the separate Marketplace application or create an account to get started.</p><div className="release-actions"><a href="https://assetpass-app.vercel.app/register" className="home-primary-button">Get started <span>→</span></a><a href={MARKETPLACE_URL} className="release-final-link">Go to Marketplace ↗</a></div></div></section>
+    <section className="release-final"><div className="home-container"><small>START WITH THE RIGHT EXPERIENCE</small><h2>Bring your assets into clearer view.</h2><p>Explore AssetPass Core, discover the separate Marketplace application or create an account to get started.</p><div className="release-actions"><a href="https://app.assetpass.nexushubgroup.co.ke/register" className="home-primary-button">Get started <span>→</span></a><a href={MARKETPLACE_URL} className="release-final-link">Go to Marketplace ↗</a></div></div></section>
 
     <footer className="home-footer"><div className="home-container"><div className="home-footer-main"><div><Link href="/" className="home-brand home-footer-brand"><BrandMark/><span>Asset<span>Pass</span></span></Link><p>Manage assets. Extend their value. Keep every transition accountable.</p></div><div className="home-footer-groups"><div className="home-footer-group"><strong>Explore</strong><Link href="/platform">Platform</Link><a href={MARKETPLACE_URL}>Marketplace ↗</a><Link href="/organizations">Organizations</Link><Link href="/how-it-works">How it works</Link></div><div className="home-footer-group"><strong>Company</strong><Link href="/about">About</Link><Link href="/developers">Developers</Link><Link href="/resources">Resources</Link></div><div className="home-footer-group"><strong>Help & information</strong><Link href="/support">Support</Link><Link href="/contact">Contact</Link><Link href="/legal">Legal</Link><Link href="/security">Security</Link><Link href="/scan">Scan QR</Link></div></div></div><div className="home-footer-bottom"><span>© 2026 AssetPass. All rights reserved.</span><span>Asset lifecycle management · Connected marketplace</span></div></div></footer>
   </main>;
