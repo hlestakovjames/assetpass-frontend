@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "Give every asset a persistent digital identity. Connect asset passports, custody, condition and lifecycle history for individuals and organisations.",
   applicationName: "AssetPass",
-  icons: { icon: [{ url: "/brand/Assetpass%20Logo.png", type: "image/png" }] },
+  icons: { icon: [{ url: "/brand/AssetPass-Orbiting-Emblem.png", type: "image/png" }] },
   keywords: [
     "asset management",
     "asset lifecycle management",
