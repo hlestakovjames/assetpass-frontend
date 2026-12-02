@@ -16,7 +16,7 @@ const lifecycle = [
 function BrandMark() {
   return (
     <Image
-      src="/brand/Assetpass%20Logo.png"
+      src="/brand/AssetPass-Orbiting-Emblem.png"
       alt=""
       width={48}
       height={48}
@@ -43,7 +43,7 @@ export default function Home() {
         </div>
         <div className="release-hero-panel" aria-label="Illustrative connected asset record">
           <div className="release-panel-top"><span>ASSET RECORD</span><span>ILLUSTRATIVE VIEW</span></div>
-          <div className="release-panel-symbol"><BrandMark/></div>
+          <div className="release-panel-symbol"><Image src="/brand/AssetPass-Digital-Workspace-Dashboard.png" alt="Illustrative AssetPass digital workspace dashboard" width={1200} height={720} className="h-full w-full object-contain p-3" priority /></div>
           <div className="release-panel-title"><small>THE DIGITAL ASSET PASSPORT</small><strong>One asset. A persistent digital identity.</strong><p>Identity · Condition · Custody · History</p></div>
           <div className="release-panel-bottom"><span>QR-enabled identification</span><span>AssetPass Core</span></div>
         </div>
@@ -57,7 +57,7 @@ export default function Home() {
       <div className="release-section-heading"><div><small>THE ASSETPASS ECOSYSTEM</small><h2>Two connected experiences.</h2></div><p>Core asset management and Marketplace discovery work alongside one another while retaining their distinct responsibilities.</p></div>
       <div className="release-pillar-grid">
         <article className="release-pillar release-core"><span className="release-index">01 / ASSETPASS CORE</span><div className="release-pillar-icon">◈</div><h3>Manage assets with clarity.</h3><p>Give each registered asset a persistent digital identity and connect the information that follows it throughout its useful life.</p><ul><li>Digital asset passports and structured records</li><li>Ownership, custody and assignment distinctions</li><li>Condition, inspection and maintenance history</li><li>Traceable transfers and lifecycle events</li></ul><Link href="/platform">Explore AssetPass Core <b>→</b></Link></article>
-        <article className="release-pillar release-market"><span className="release-index">02 / ASSETPASS MARKETPLACE</span><div className="release-market-art"><div className="release-market-orbit"/><Image src="/brand/Assetpass%20Marketplace%20icon.png" alt="" width={68} height={68} className="relative z-10 h-[68px] w-[68px] object-contain" /></div><h3>Discover new asset opportunities.</h3><p>Explore a separate experience for discovering eligible assets and connecting people or organisations with new opportunities.</p><ul><li>Dedicated Marketplace application</li><li>Asset discovery and enquiries</li><li>Owner-directed sale, donation and exchange pathways</li><li>Listings do not themselves transfer ownership or custody</li></ul><a href={MARKETPLACE_URL}>Enter AssetPass Marketplace <b>↗</b></a></article>
+        <article className="release-pillar release-market"><span className="release-index">02 / ASSETPASS MARKETPLACE</span><div className="release-market-art"><div className="release-market-orbit"/><Image src="/brand/AssetPass-Marketplace-Logo.png" alt="" width={68} height={68} className="relative z-10 h-[68px] w-[68px] object-contain" /></div><h3>Discover new asset opportunities.</h3><p>Explore a separate experience for discovering eligible assets and connecting people or organisations with new opportunities.</p><ul><li>Dedicated Marketplace application</li><li>Asset discovery and enquiries</li><li>Owner-directed sale, donation and exchange pathways</li><li>Listings do not themselves transfer ownership or custody</li></ul><a href={MARKETPLACE_URL}>Enter AssetPass Marketplace <b>↗</b></a></article>
       </div>
     </div></section>
 
