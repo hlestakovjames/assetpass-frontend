@@ -3,7 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 
-const MARKETPLACE_URL = "https://assetpass-app.vercel.app/marketplace";
+const MARKETPLACE_URL = "https://marketplace.assetpass.nexushubgroup.co.ke";
+const APP_URL = "https://app.assetpass.nexushubgroup.co.ke";
 
 const links = [
   { href: "/platform", label: "Platform" },
@@ -19,7 +20,7 @@ export function PublicNavigation() {
 
   return (
     <div className="home-nav-menu">
-      <a href="https://assetpass-app.vercel.app" className="home-mobile-login">Login</a>
+      <a href={APP_URL} className="home-mobile-login">Login</a>
       <button
         type="button"
         className="home-mobile-menu-toggle"
@@ -40,8 +41,8 @@ export function PublicNavigation() {
         </nav>
         <div className="home-nav-actions">
           <Link href="/scan" className="home-scan-link" onClick={() => setOpen(false)}>Scan QR</Link>
-          <a href="https://assetpass-app.vercel.app" className="home-login">Login</a>
-          <a href="https://assetpass-app.vercel.app/register" className="home-register">Get started <span aria-hidden="true">→</span></a>
+          <a href={APP_URL} className="home-login">Login</a>
+          <a href={`${APP_URL}/register`} className="home-register">Get started <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
