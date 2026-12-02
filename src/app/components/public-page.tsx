@@ -8,7 +8,7 @@ const MARKETPLACE_URL = "https://marketplace.assetpass.nexushubgroup.co.ke";
 function Mark() {
   return (
     <Image
-      src="/brand/Assetpass%20Logo.png"
+      src="/brand/AssetPass-Orbiting-Emblem.png"
       alt=""
       width={48}
       height={48}
