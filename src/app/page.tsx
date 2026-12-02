@@ -44,7 +44,7 @@ export default function Home() {
         <div className="release-hero-panel" aria-label="Illustrative connected asset record">
           <div className="release-panel-top"><span>ASSET RECORD</span><span>ILLUSTRATIVE VIEW</span></div>
           <div className="release-panel-symbol"><Image src="/brand/AssetPass-Digital-Workspace-Dashboard.png" alt="Illustrative AssetPass digital workspace dashboard" width={1200} height={720} className="h-full w-full object-contain p-3" priority /></div>
-          <div className="release-panel-title"><small>THE DIGITAL ASSET PASSPORT</small><strong>One asset. A persistent digital identity.</strong><p>Identity · Condition · Custody · History</p></div>
+          <div className="release-panel-title"><small>DIGITAL ASSET IDENTITY</small><strong>One asset. One connected record.</strong><p>Identity · Responsibility · Lifecycle</p></div>
           <div className="release-panel-bottom"><span>QR-enabled identification</span><span>AssetPass Core</span></div>
         </div>
       </div>
