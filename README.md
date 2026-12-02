@@ -2,7 +2,9 @@
 
 **Repository:** hlestakovjames/assetpass-frontend  
 **Application responsibility:** Public AssetPass website, product information, public QR/passport entry points and visitor guidance.  
-**Marketplace boundary:** Marketplace is a separate application. Public-site Marketplace navigation and the legacy `/marketplace` route hand visitors to `https://assetpass-app.vercel.app/marketplace`.  
+**Canonical public website:** https://assetpass.nexushubgroup.co.ke  
+**Marketplace boundary:** Marketplace is a separate application at https://marketplace.assetpass.nexushubgroup.co.ke. Public-site Marketplace navigation and the legacy `/marketplace` route hand visitors to that official domain.  
+**Authenticated App:** https://app.assetpass.nexushubgroup.co.ke  
 **Implementation status:** Public presentation, contact information and QR-scanning foundation. Marketplace listing data, public passport lookup, Public AI Assistant and developer portal are not currently verified as live. Legal content is a general publication draft requiring legal review.
 
 ## Responsibility boundary
@@ -41,7 +43,7 @@ A route existing does not mean its underlying backend capability is implemented.
 
 ## Marketplace application handoff
 
-The Marketplace is a separate application. Public-site links and the legacy `/marketplace` route lead to `https://assetpass-app.vercel.app/marketplace`. The Marketplace route in the authenticated app is currently an application foundation; public listings, search, filters and listing details are not yet implemented there. The handoff must not be described as proof that live Marketplace discovery is available.
+The Marketplace is a separate application at https://marketplace.assetpass.nexushubgroup.co.ke. Public-site links and the legacy `/marketplace` route lead to that canonical Marketplace domain. The Marketplace route in the authenticated App is a separate participant experience. The handoff must not be described as proof that live Marketplace discovery is available.
 
 ## Public AI Assistant boundary
 
@@ -73,9 +75,10 @@ Open http://localhost:3000.
 
 ## Integration and content rules
 
-- Login and registration hand off to the authenticated AssetPass application.
-- Marketplace navigation hands off to the separate Marketplace application.
-- Do not hard-code an unconfirmed custom production domain.
+- Login and registration hand off to the authenticated AssetPass App at https://app.assetpass.nexushubgroup.co.ke.
+- Marketplace navigation hands off to https://marketplace.assetpass.nexushubgroup.co.ke.
+- These are the owner-confirmed canonical public application domains.
+- Do not publish backend service addresses, API hostnames, credentials or private integration configuration in public website content.
 - Use only the published phone, WhatsApp and email details for contact links.
 - Legal wording is a general draft; do not represent it as legal advice or a completed legal review.
 - Do not claim public API access or developer integrations until the developer portal and API access policy are implemented.
