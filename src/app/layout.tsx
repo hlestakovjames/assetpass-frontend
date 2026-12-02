@@ -1,23 +1,24 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "AssetPass | The Asset Ecosystem Platform",
+    default: "AssetPass | Intelligent Asset Lifecycle Management",
     template: "%s | AssetPass",
   },
   description:
-    "Manage assets. Extend their value. Keep every transition accountable. AssetPass connects asset lifecycle management with a dedicated Marketplace experience.",
+    "Give every asset a persistent digital identity. Connect asset passports, custody, condition and lifecycle history for individuals and organisations.",
   applicationName: "AssetPass",
   icons: { icon: [{ url: "/brand/Assetpass%20Logo.png", type: "image/png" }] },
   keywords: [
     "asset management",
     "asset lifecycle management",
     "asset custody",
-    "QR asset tracking",
+    "QR asset identification",
     "digital asset passport",
-    "asset marketplace",
+    "asset maintenance history",
     "organizational asset management",
+    "personal asset management",
   ],
   robots: {
     index: true,
